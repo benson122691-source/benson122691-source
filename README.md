@@ -23,7 +23,7 @@
 
 ## 🧰 技術
 
-**語言**：Python · SQL · HTML / CSS / JavaScript
-**機器學習**：scikit-learn · LightGBM · XGBoost · pandas · NumPy
-**LLM / Agent**：多 agent 架構 · tool calling · 評測集設計 · prompt injection 防護
-**後端與部署**：FastAPI · Flask · Docker / docker compose · MySQL（PyMySQL）· pytest
+- **語言**：Python · SQL · HTML / CSS / JavaScript
+- **機器學習**：scikit-learn · LightGBM · XGBoost · pandas · NumPy
+- **LLM / Agent**：多 agent 架構 · tool calling · 評測集設計 · prompt injection 防護
+- **後端與部署**：FastAPI · Flask · Docker / docker compose · MySQL（PyMySQL）· pytest
