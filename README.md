@@ -13,7 +13,7 @@
 | 專案 | 在做什麼 | 技術 |
 |---|---|---|
 | [**住院日額理賠自動審核（ABAP OO）**](https://github.com/benson122691-source/abap-claim-review) | 依南山人壽公開的住院日額健康保險樣本條款簡化，實作 6 條審核規則、給付計算與合併住院判斷，自動決定核准、人工覆核、補件或拒絕。18 個 ABAP Unit 單元測試涵蓋邊界值，另附 MySQL 版本對照。 | ABAP OO（介面、多型、例外類別）、內表、ABAP Unit、open-abap、MySQL |
-| [**詐騙訊息多 Agent 查核系統**](https://github.com/benson122691-source/multi-agent) | 貼上可疑訊息或截圖，多個 AI agent 平行查核連結、話術、身分與相似案例，回傳風險等級與證據。用同一份測試集比較 V0～V4 五種架構；模型服務出錯時，依序重試、改用規則、降級成分類器，不讓查核中斷。 | LLM agents（Gemini / Claude）、FastAPI、scikit-learn、Docker、pytest |
+| [**詐騙訊息多 Agent 查核系統**](https://github.com/benson122691-source/multi-agent)<br>🔗 [線上 Demo](https://multi-agent-cq5z.onrender.com) | 貼上可疑訊息或截圖，多個 AI agent 平行查核連結、話術、身分與相似案例，回傳風險等級與證據。用同一份測試集比較 V0～V4 五種架構；模型服務出錯時，依序重試、改用規則、降級成分類器，不讓查核中斷。 | LLM agents（Gemini / Claude）、FastAPI、scikit-learn、Docker、Render 部署、pytest |
 | [**ReplenishAI：需求預測與補貨決策**](https://github.com/benson122691-source/replenish) | 預測 28 天銷量並轉成建議訂購量，以「持有成本＋缺貨成本」評估模型；在合成 M5 格式資料上，LightGBM 比移動平均基準降低約 20% 總成本。 | LightGBM、時間序列、庫存政策模擬、FastAPI、Docker |
 
 ### 其他專案
@@ -31,4 +31,4 @@
 - **語言**：Python · SQL · HTML / CSS / JavaScript
 - **資料與機器學習**：scikit-learn · LightGBM · XGBoost · pandas · NumPy
 - **LLM / Agent**：多 agent 架構 · tool calling · 評測集設計
-- **後端與部署**：FastAPI · Flask · Docker / docker compose · MySQL · pytest
+- **後端與部署**：FastAPI · Flask · Docker / docker compose · Render · MySQL · pytest
